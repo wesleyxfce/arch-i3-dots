@@ -193,8 +193,10 @@ client.focused_inactive #333333 #5f676a #ffffff #484e50
 client.unfocused        #333333 #222222 #888888 #292d2e
 client.urgent           #2f343a #900000 #ffffff #900000   
 
+default_border pixel 2
+default_floating_border pixel 2
 
-gaps inner 8
+gaps inner 9
 gaps outer 0   
 
 exec_always --no-startup-id polybar example &
